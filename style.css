@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.app-header {
+  text-align: center;
+  background: #0d6efd;
+  color: white;
+  padding: 1rem;
+}
+
+.logo {
+  width: 60px;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    margin: 1rem;
+  }
+}
